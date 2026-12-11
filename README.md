@@ -206,7 +206,7 @@ While building this project, I practiced writing C functions, organizing records
 
 ## Author
 
-- **Revan**
+- **Revanth**
 - B.Tech Computer Science Engineering Student
 
 Add your GitHub profile, LinkedIn profile and email when they are ready.
