@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" rx="18" fill="#172033"/>
+  <g fill="none" stroke="#64748b" stroke-width="2" opacity="0.45">
+    <path d="M0 75H1200M0 150H1200M0 225H1200"/>
+    <path d="M150 0V300M300 0V300M450 0V300M600 0V300M750 0V300M900 0V300M1050 0V300"/>
+  </g>
+  <g transform="translate(80 55)">
+    <rect x="0" y="30" width="44" height="160" rx="6" fill="#38bdf8"/>
+    <rect x="52" y="10" width="44" height="180" rx="6" fill="#818cf8"/>
+    <rect x="104" y="45" width="44" height="145" rx="6" fill="#22c55e"/>
+    <rect x="156" y="20" width="44" height="170" rx="6" fill="#f59e0b"/>
+    <rect x="-12" y="190" width="224" height="12" rx="6" fill="#e2e8f0"/>
+  </g>
+  <text x="350" y="145" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700">Library Management System</text>
+  <text x="354" y="195" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="24">A console-based C project</text>
+</svg>
