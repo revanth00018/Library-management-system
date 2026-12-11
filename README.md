@@ -72,27 +72,53 @@ flowchart TD
 
 ## Screenshots
 
-Actual application screenshots are not included yet. I need to capture the following images while running `library.c`:
-
-| Filename | What to capture |
-| --- | --- |
-| `screenshots/main-menu.png` | The complete menu shown when the program starts |
-| `screenshots/add-book.png` | Entering a new book ID, title and author |
-| `screenshots/display-books.png` | The book list after at least one book is added |
-| `screenshots/issue-and-return.png` | The status changing after issue and return operations |
-| `screenshots/search-delete.png` | A successful search or delete operation |
-
-After capturing the images, add this section for each image:
-
-```markdown
 ### Main Menu
 
 <p align="center">
-  <img src="screenshots/main-menu.png" alt="Library menu" width="80%">
+  <img src="screenshots/main-menu.png" alt="Library management system main menu" width="85%">
 </p>
 
 The program displays seven options and waits for the user's choice.
-```
+
+### Add Book
+
+<p align="center">
+  <img src="screenshots/add-book.png" alt="Adding a book in the library application" width="85%">
+</p>
+
+The user enters a book ID, title and author name, then the program confirms that the book was added.
+
+### Display Books
+
+<p align="center">
+  <img src="screenshots/display-books.png" alt="Displaying available library books" width="85%">
+</p>
+
+This screen shows the stored book details and marks the book as available.
+
+### Search Book
+
+<p align="center">
+  <img src="screenshots/search-book.png" alt="Searching for a book by ID" width="85%">
+</p>
+
+The program searches the library by ID and displays the matching book details.
+
+### Issue and Return Book
+
+<p align="center">
+  <img src="screenshots/issue-return-book.png" alt="Issuing and returning a library book" width="85%">
+</p>
+
+This output shows that the book can be issued, returned and then displayed as available again.
+
+### Delete Book
+
+<p align="center">
+  <img src="screenshots/delete-book.png" alt="Deleting a book from the library" width="85%">
+</p>
+
+The program confirms when a matching book is deleted from the in-memory list.
 
 ## Installation
 
